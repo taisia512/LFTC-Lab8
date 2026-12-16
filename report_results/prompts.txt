@@ -1,0 +1,21 @@
+Prompt sequence
+
+Relevant excerpts in English, in the order they were received.
+
+1. For the mini DSL parser
+   Requirement 1: use GenAI to translate source code to C
+   Requirement 2: Validate generated code
+   Requirement 3: Run and compare to the output of yacc/ANTLR
+   See attachment for details (Lab8_2026.docx).
+
+2. So we were supposed to translate the Python code, not the exercises?
+
+3. No. For the mini DSL parser. Not the exercises.
+
+4. We need to translate the .py files from Lab 7, not the .txt files.
+
+5. Then update both the documentation and the code.
+
+6. We also want to compare what the original Yacc parser does with what the new one does.
+
+The first version translated individual DSL programs. Messages 2–5 clarified that the parser implementation itself was the translation target. Message 6 added a direct comparison with the original Lab 6 PLY Yacc parser. The model read the Python files in the workspace.

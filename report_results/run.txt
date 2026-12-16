@@ -1,0 +1,20 @@
+gcc (Rev5, Built by MSYS2 project) 16.1.0
+bad_expression reject 0 0
+lab_failed accept 469 347
+large accept 98106 67072
+large_sum accept 150109 105075
+operators accept 268 199
+program_invalid reject 0 0
+program_syntax_invalid reject 0 0
+program_valid accept 168 128
+program_valid1 accept 469 347
+compile ll1 954.438
+compile yacc 956.791
+median ms: ll1_source yacc_source ll1_pif yacc_pif original_pif
+lab_failed 21.27 19.648 18.636 18.676 226.881
+large 116.751 136.246 126.155 97.779 532.061
+large_sum 124.051 130.582 116.325 129.608 638.098
+operators 19.983 18.898 18.206 17.172 231.243
+program_valid 19.979 19.365 17.877 17.491 226.972
+program_valid1 20.219 19.565 19.292 18.599 238.691
+All checks passed.

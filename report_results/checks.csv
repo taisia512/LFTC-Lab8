@@ -1,0 +1,10 @@
+program,L7,L6,LL1_C,Yacc_C,nodes,reductions
+bad_expression,reject,reject,reject,reject,0,0
+lab_failed,accept,accept,accept,accept,469,347
+large,accept,accept,accept,accept,98106,67072
+large_sum,accept,accept,accept,accept,150109,105075
+operators,accept,accept,accept,accept,268,199
+program_invalid,reject,scanner,reject,reject,0,0
+program_syntax_invalid,reject,reject,reject,reject,0,0
+program_valid,accept,accept,accept,accept,168,128
+program_valid1,accept,accept,accept,accept,469,347
