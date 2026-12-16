@@ -1,0 +1,28 @@
+program -> statement_list
+statement_list -> statement statement_list | epsilon
+statement -> declaration_stmt | assignment_stmt | input_stmt | output_stmt | if_stmt | for_stmt
+declaration_stmt -> simple_declaration | gradelist_declaration
+simple_declaration -> INT IDENTIFIER | REAL IDENTIFIER
+gradelist_declaration -> GRADELIST IDENTIFIER := [ number_list ]
+number_list -> number number_tail_list | epsilon
+number_tail_list -> , number number_tail_list | epsilon
+assignment_stmt -> IDENTIFIER := expression
+input_stmt -> INPUT IDENTIFIER
+output_stmt -> OUTPUT output_value
+output_value -> expression | STRING
+if_stmt -> IF condition THEN statement_list else_part END
+else_part -> ELSE statement_list | epsilon
+condition -> comparison condition_rest
+condition_rest -> logical_op comparison condition_rest | epsilon
+comparison -> expression comparison_op expression
+comparison_op -> == | != | > | < | >= | <=
+logical_op -> AND | OR
+for_stmt -> FOR IDENTIFIER IN IDENTIFIER DO statement_list END
+expression -> term expression_rest
+expression_rest -> add_op term expression_rest | epsilon
+add_op -> + | -
+term -> factor term_rest
+term_rest -> mult_op factor term_rest | epsilon
+mult_op -> * | / | %
+factor -> IDENTIFIER | number | ( expression )
+number -> INTEGER | REAL_NUMBER

@@ -1,0 +1,5 @@
+S -> B A
+A -> + B A | epsilon
+B -> D C
+C -> * D C | epsilon
+D -> ( S ) | a
