@@ -1,0 +1,16 @@
+INT value
+REAL score
+GRADELIST grades := [1, 2.5, 3]
+GRADELIST emptyList := []
+INPUT value
+score := (value + 1) * 2.5 / 2 - 1
+IF value != 0 AND score <= 10 OR value == 4 THEN
+    OUTPUT "value -> score"
+ELSE
+    OUTPUT value % 2
+END
+FOR value IN grades DO
+    IF value > 1 THEN
+        OUTPUT value
+    END
+END
